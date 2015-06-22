@@ -15,7 +15,6 @@ Git — распределённая VCS. Это значит, что мы ра�
 
 ## Настройка
 ### Создания пользователя
-
 `$ git config --global user.name «First Last»`
 
 `$ git config --global user.email «email@example.com»`
