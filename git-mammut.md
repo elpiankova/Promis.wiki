@@ -14,6 +14,7 @@ Git — распределённая VCS. Это значит, что мы ра�
 5. После того, как фича (багфикс) написаны, оттестированы и готовы к продакшну, мержим ветку в master.
 ## Настройка
 ### Создания пользователя
+
 `$ git config --global user.name «First Last»`
 
 `$ git config --global user.email «email@example.com»`
