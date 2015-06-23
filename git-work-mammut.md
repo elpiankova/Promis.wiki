@@ -1,12 +1,9 @@
 # Git на практике
-## ## Создания пользователя
+## Создания пользователя
 
 `$ git config --global user.name «mammut»` - вводим имя нового пользователя
 
 `$ git config --global user.email «email@example.com»` - вводим email нового пользователя
-
-***
-
 
 **Для того чтобы включить подсветку вывода в консоли для GIT, необходимо выполнить команды:**
 
@@ -17,3 +14,5 @@
 `$ git config --global color.branch true`
 
 `$ git config --global color.interactive true`
+
+***
