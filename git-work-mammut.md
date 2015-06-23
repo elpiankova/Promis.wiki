@@ -1,8 +1,12 @@
 # Git на практике
 ## ## Создания пользователя
-`$ git config --global user.name «First Last»`
 
-`$ git config --global user.email «email@example.com»`
+`$ git config --global user.name «mammut»` - вводим имя нового пользователя
+
+`$ git config --global user.email «email@example.com»` - вводим email нового пользователя
+
+***
+
 
 **Для того чтобы включить подсветку вывода в консоли для GIT, необходимо выполнить команды:**
 
