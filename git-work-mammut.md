@@ -15,4 +15,9 @@
 
 `$ git config --global color.interactive true`
 
+## Загрузка репозитория
+Дальше нужно скачать удаленный репозиторий чтобы начать работу над имеющимся проектом
+копировать можно через HTTPS, SSH 
+`$ git clone https://github.com/elpiankova/Promis.git`
+
 ***
