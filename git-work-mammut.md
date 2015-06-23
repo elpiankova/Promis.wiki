@@ -1,9 +1,9 @@
 # Git на практике
 ## Создания пользователя
 
-`$ git config --global user.name «mammut»` - вводим имя нового пользователя
+`$ git config --global user.name «mammut»` - Вводим имя нового пользователя
 
-`$ git config --global user.email «email@example.com»` - вводим email нового пользователя
+`$ git config --global user.email «email@example.com»` - Вводим email нового пользователя
 
 Для того чтобы включить подсветку вывода в консоли для GIT, необходимо выполнить команды:
 
@@ -17,7 +17,10 @@
 
 ## Загрузка репозитория
 Дальше нужно скачать удаленный репозиторий чтобы начать работу над имеющимся проектом
-копировать можно через HTTPS, SSH 
-`$ git clone https://github.com/elpiankova/Promis.git`
+копировать можно через HTTPS или SSH 
+
+`$ git clone https://github.com/elpiankova/Promis.git` - Клонирования через HTTPS
+
+`$ git clone git@github.com:elpiankova/Promis.git` - Клонирования через SSH
 
 ***
