@@ -2,7 +2,7 @@
 ***
 * For starting request creation FRONTEND must create GET request in format GET /number HTTP/1.1 where "number" consists field with information about current number of the request.
 
-* Then from the FRONTEND part must be GET request in format GET /orbit_flag HTTP/1.1 where "orbit_flag" consists field with information about list of the possible orbit types ('y','n','p') in format:
+* Then from the FRONTEND part must be GET request in format GET /orbit_flag HTTP/1.1 where "orbit_flag" consists field with information about list of the possible orbit types (`'y','n','p'`) in format:
 
 
 >    [
@@ -15,7 +15,7 @@
 >   ]
 
 
-* Then from the FRONTEND part must be GET request in format GET /devices HTTP/1.1 where "devices" consists list of the devices with its modes in format:
+* Then from the FRONTEND part must be GET request in format GET /devices HTTP/1.1 where `"devices"` consists list of the devices with its modes in format:
 
 >
 >    [
