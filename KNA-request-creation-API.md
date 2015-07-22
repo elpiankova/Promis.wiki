@@ -45,7 +45,7 @@
 
 At the next part we should create POST request with information in JSON format. This JSON format utilized by us for request creation (POST request). To create this type of the request we use URL with name looks like http://domain_name/request/.
 
-All of fields have must be filled by typing corresponding information.
+### All of fields have must be filled by typing corresponding information.
 
 Field `"number"` should be unique number of the request.
 
