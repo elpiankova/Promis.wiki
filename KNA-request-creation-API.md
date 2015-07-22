@@ -6,16 +6,27 @@
 * Then from the FRONTEND part must be GET request in format GET /devices HTTP/1.1 where "devices" consists list of the devices with its modes in format:
 
 [
+
     {
+
         "name": "Wave probe WP(count3)",
+
         "code": "WP0000",
+
         "modes": [
+
             {
+
                 "name": "700 Hz Frequency",
+
                 "code": "MODE1"
+
             }
+
         ]
+
     },...
+
 ]
 
 At the next part we should create POST request with information in JSON format. This JSON format utilized by us for request creation (POST request). To create this type of the request we use URL with name looks like http://domain_name/request/.
