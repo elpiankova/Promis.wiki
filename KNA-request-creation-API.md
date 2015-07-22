@@ -5,11 +5,11 @@
 
     [
 
-         {"name": "upward", "code": "y"},
+        {"name": "upward", "code": "y"},
 
-         {"name": "downward", "code": "n"},
+        {"name": "downward", "code": "n"},
 
-         {"name": "any", "code": "p"}
+        {"name": "any", "code": "p"}
 
     ]
 
