@@ -19,23 +19,23 @@
 
     [
 
-         {
+        {
 
-             "name": "Wave probe WP(count3)",
+            "name": "Wave probe WP(count3)",
 
-             "code": "WP0000",
+            "code": "WP0000",
 
-             "modes": [
+            "modes": [
 
-                {
+               {
 
-                     "name": "700 Hz Frequency",
+                    "name": "700 Hz Frequency",
 
-                     "code": "MODE1"
+                    "code": "MODE1"
 
-                }
+               }
 
-            ]
+           ]
 
         },...
 
