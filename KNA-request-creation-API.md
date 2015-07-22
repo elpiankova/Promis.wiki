@@ -67,7 +67,9 @@ Field `"time_duration"` should be filled by information about power supply durat
 
 Field `"argumet_part"` should be filled by information about additional information. 
 
-Field `"device"` which choose from lists in upper part of this text. Field `"mode"` which choose from lists in upper part of this text. 
+Field `"device"` which choose from lists in upper part of this text. 
+
+Field `"mode"` which choose from lists in upper part of this text. 
 > 
 >    {
 >
