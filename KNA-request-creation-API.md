@@ -6,13 +6,11 @@
 
 
 `    [`
-
        `{"name": "upward", "code": "y"},`
 
         `{"name": "downward", "code": "n"},`
 
         `{"name": "any", "code": "p"}`
-
    `]`
 
 
