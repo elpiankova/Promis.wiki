@@ -6,7 +6,8 @@
 
 
 >    [
->       {"name": "upward", "code": "y"},
+>
+>        {"name": "upward", "code": "y"},
 >
 >        {"name": "downward", "code": "n"},
 >
