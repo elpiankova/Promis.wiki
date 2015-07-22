@@ -55,7 +55,7 @@ Field `"date_end"` should be filled by information about end of the processing r
 
 Field `"orbit_flag"` can posses the value of `'y'`,`'n'` or `'p'` - upward orbit, downward orbit, any orbit correspondingly. 
 
-Field "latitude_start" should be filled by information about processing session starting point. 
+Field `"latitude_start"` should be filled by information about processing session starting point. 
 
 Fields `"longitude_left"&"longitude_right"` should be filled by information about longitude range measures of the starting point processing session. 
 
