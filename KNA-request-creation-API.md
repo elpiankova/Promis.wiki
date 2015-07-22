@@ -55,31 +55,31 @@ Field "time_delay" should be filled by information about time delay before switc
 >
 >        "date_start": "2015-07-15",
 >
-        "date_end": "2015-07-16",
-
-        "orbit_flag": "y",
-
-        "latitude_start": "30.0",
-
-        "longitude_left": "0.0",
-
-        "longitude_right": "359.0",
-
-        "switches": [
-
-            {
-
-                "time_delay": "00:00:01",
-
-                "time_duration": "00:00:30",
-
-                "argument_part": "qwe",
-
-                "device": "Wave probe WP(count3)",
-
-                "mode": "5KHz Frequency"
-
-            }
-
-        ]
-    }
+>        "date_end": "2015-07-16",
+>
+>        "orbit_flag": "y",
+>
+>        "latitude_start": "30.0",
+>
+>        "longitude_left": "0.0",
+>
+>        "longitude_right": "359.0",
+>
+>        "switches": [
+>
+>            {
+>
+>                "time_delay": "00:00:01",
+>
+>                "time_duration": "00:00:30",
+>
+>                "argument_part": "qwe",
+>
+>                "device": "Wave probe WP(count3)",
+>
+>                "mode": "5KHz Frequency"
+>
+>            }
+>
+>        ]
+>    }
