@@ -49,7 +49,7 @@ Field "number" should be unique number of the request. Field "date_start" should
 
 Field "time_delay" should be filled by information about time delay before switching on power supply of the device. Field "time_duration" should be filled by information about power supply duration of the device. Field "argumet_part" should be filled by information about additional information. Field "device" which choose from lists in upper part of this text. Field "mode" which choose from lists in upper part of this text. 
 
-  
+ ` 
     {
 
         "number": 2,
@@ -84,4 +84,4 @@ Field "time_delay" should be filled by information about time delay before switc
 
         ]
     }
-
+`
