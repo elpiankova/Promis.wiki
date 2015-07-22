@@ -5,15 +5,15 @@
 * Then from the FRONTEND part must be GET request in format GET /orbit_flag HTTP/1.1 where "orbit_flag" consists field with information about list of the possible orbit types ('y','n','p') in format:
 
 
->    [
->
->       {"name": "upward", "code": "y"},
->
->        {"name": "downward", "code": "n"},
->
->        {"name": "any", "code": "p"}
->
->    ]
+`    [`
+
+       `{"name": "upward", "code": "y"},`
+
+        `{"name": "downward", "code": "n"},`
+
+        `{"name": "any", "code": "p"}`
+
+   `]`
 
 
 * Then from the FRONTEND part must be GET request in format GET /devices HTTP/1.1 where "devices" consists list of the devices with its modes in format:
