@@ -1,4 +1,24 @@
-This JSON format utilized by us for request creation (POST request). To create this type of the request we use URL with name looks like http://<domain_name>/request.
+* For starting request creation FRONTEND must create GET request in format GET /number HTTP/1.1 where "number" consists field with information about current number of the request.
+
+* Then from the FRONTEND part must be GET request in format GET /orbit_flag HTTP/1.1 where "orbit_flag" consists field with information about list of the possible orbit types ('y','n','p') in format:
+[{"name": "upward", "code": "y"}, {"name": "downward", "code": "n"}, {"name": "any", "code": "p"}]
+
+* Then from the FRONTEND part must be GET request in format GET /devices HTTP/1.1 where "devices" consists list of the devices with its modes in format:
+
+[
+    {
+        "name": "Wave probe WP(count3)",
+        "code": "WP0000",
+        "modes": [
+            {
+                "name": "700 Hz Frequency",
+                "code": "MODE1"
+            }
+        ]
+    },...
+]
+
+At the next part we should create POST request with information in JSON format. This JSON format utilized by us for request creation (POST request). To create this type of the request we use URL with name looks like http://domain_name/request/.
 
 All of fields have must be filled by typing corresponding information.
 Field "number" should be unique number of the request. Field "date_start" should be filled by information of the start processing date of the request. Field "date_end" should be filled by information about end of the processing request. Field "orbit_flag" can posses the value of 'y','n' or 'p' - upward orbit, downward orbit, any orbit correspondingly. Field "latitude_start" should be filled by information about processing session starting point. Fields "longitude_left"&"longitude_right" should be filled by information about longitude range measures of the starting point processing session. Field "switches" contains dictionary with information about devices switches.
