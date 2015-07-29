@@ -86,10 +86,15 @@ Field `"mode"` which choose from lists in upper part of this text.
 >        "longitude_left": "0.0",
 >
 >        "longitude_right": "359.0",
+>    }
+
+
 >
 >        "switches": [
 >
 >            {
+>
+>                "number": 2,
 >
 >                "time_delay": "00:00:01",
 >
@@ -104,4 +109,3 @@ Field `"mode"` which choose from lists in upper part of this text.
 >            }
 >
 >        ]
->    }
