@@ -89,9 +89,9 @@ Field `"mode"` which choose from lists in upper part of this text.
 >    }
 
 
->
->        "switches": [
->
+
+      
+
 >            {
 >
 >                "number": 2,
@@ -108,4 +108,4 @@ Field `"mode"` which choose from lists in upper part of this text.
 >
 >            }
 >
->        ]
+>        
