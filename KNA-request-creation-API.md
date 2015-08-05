@@ -19,23 +19,21 @@
 
 >
 >    [
->
+
 >        {
->
+
 >            "name": "Wave probe WP(count3)",
->
+
 >            "code": "WP0000",
->
+
 >            "modes": [
->
+
 >               {
->
 >                   "name": "700 Hz Frequency",
->
->                    "code": "MODE1"
->
+>                   "code": "MODE1",
+>                   "data_speed": 50,
+>                   "power": 10.0
 >               }
->
 >           ]
 >
 >        },...
