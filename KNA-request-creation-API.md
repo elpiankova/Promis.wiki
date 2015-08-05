@@ -88,7 +88,7 @@ At the next part we should create POST request with information in JSON format. 
 >
 >                "device": "Wave probe WP(count3)",
 >
->                "mode": "5KHz Frequency"
+>                "mode": "5KHz Frequency",
 >
 >                "power_amount": 10.0,
 >
