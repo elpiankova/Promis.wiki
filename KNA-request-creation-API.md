@@ -67,7 +67,7 @@ At the next part we should create POST request with information in JSON format. 
 >
 >        "longitude_left": "0.0",
 >
->        "longitude_right": "359.0",
+>        "longitude_right": "359.0"
 >    }
 
 # POST request for Device switch creation
