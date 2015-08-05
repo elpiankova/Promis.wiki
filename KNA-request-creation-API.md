@@ -48,7 +48,6 @@ At the next part we should create POST request with information in JSON format. 
 ***
 
 
-
 > 
 >    {
 >
