@@ -66,13 +66,15 @@ At the next part we should create POST request with information in JSON format. 
 >        "longitude_right": "359.0",
 >    }
 
+# POST request for Device switch creation
 
+At the next part we should create POST request with information in JSON format. This JSON format utilized by us for request creation (POST request). To create this type of the request we use URL with name looks like **http://domain_name/devswitch/.**
 
       
 
 >            {
 >
->                "number": 2,
+>                "request_number": 2,
 >
 >                "time_delay": "00:00:01",
 >
@@ -83,6 +85,10 @@ At the next part we should create POST request with information in JSON format. 
 >                "device": "Wave probe WP(count3)",
 >
 >                "mode": "5KHz Frequency"
+>
+>                "power_amount": 10.0,
+>
+>                "data_amount": 128
 >
 >            }
 >
