@@ -42,6 +42,10 @@
 >    ]
 >
 
+"data_speed" - integer files in **bit per second**
+
+"power" - float data in "W" (Вт, Ваты)
+
 # POST request for Request creation
 
 At the next part we should create POST request with information in JSON format. This JSON format utilized by us for request creation (POST request). To create this type of the request we use URL with name looks like **http://domain_name/request/.**
@@ -93,6 +97,10 @@ At the next part we should create POST request with information in JSON format. 
 >            }
 >
 >       
+
+"power_amount" - float number in "W * hour" (You should multiply mode power to duration in hours)
+
+"data_amount" - integer in **byte** (You should multiply data speed to duration in seconds / 8) 
 
 ### All of fields have must be filled by typing corresponding information.
 
