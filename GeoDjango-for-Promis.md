@@ -1,12 +1,9 @@
 sudo apt-get install binutils libproj-dev gdal-bin python3-gdal libgeos++-dev
 
 
-Source: [Installing Geospatial libraries](https://docs.djangoproject.com/en/1.8/ref/contrib/gis/install/geolibs/)
+sudo apt-get install postgresql-9.3 
 
-
-sudo apt-get install postgresql-9.3
-
-sudo apt-get install postgresql-9.3-postgis-2.1
+sudo apt-get install postgist postgresql-9.3-postgis-2.1
 
 sudo apt-get install postgresql-server-dev-9.3 python3-psycopg2
 
