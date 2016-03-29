@@ -3,7 +3,7 @@ sudo apt-get install binutils libproj-dev gdal-bin python3-gdal libgeos++-dev
 
 sudo apt-get install postgresql-9.3 
 
-sudo apt-get install postgist postgresql-9.3-postgis-2.1
+sudo apt-get install postgis postgresql-9.3-postgis-2.1
 
 sudo apt-get install postgresql-server-dev-9.3 python3-psycopg2
 
