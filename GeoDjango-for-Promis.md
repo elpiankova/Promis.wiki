@@ -14,7 +14,7 @@ $ sudo adduser promis_admin
 
 $ sudo su - postgres
 
-$ createuser --createdb geo
+$ createuser --createdb promis_admin
 
 $ exit
 
