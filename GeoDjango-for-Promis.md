@@ -24,3 +24,9 @@ sudo -u promis_admin -i createdb promisdb
 sudo -u postgres psql
 
 postgres=# ALTER ROLE promis_admin WITH SUPERUSER;
+
+pip install mongoengine
+
+pip install django-rest-framework-mongoengine
+
+pip install djangorestframework-gis
